@@ -3,6 +3,21 @@
     <channel>
         <title>IINA+</title>
         <item>
+            <title>0.8.35</title>
+            <pubDate>Wed, 30 Dec 2026 07:04:37 +0000</pubDate>
+            <sparkle:version>1798614251</sparkle:version>
+            <sparkle:shortVersionString>0.8.35</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.5</sparkle:minimumSystemVersion>
+            <enclosure url="https://raw.githubusercontent.com/xjbeta/AppUpdaterAppcasts/master/IINA-Plus/IINA+%200.8.35.zip" length="14215885" type="application/octet-stream" sparkle:edSignature="yxKMtsxIStNhl/Pwy1IVuz5CCFU/eiG7hoXR2xwqi2U19qCy+rQR5zEVSYISPH7c2vTuvF3RNAynD5lgRIgcAg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/xjbeta/AppUpdaterAppcasts/master/IINA-Plus/IINA+1798614251-1790339383.delta" sparkle:deltaFrom="1790339383" length="3848638" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="J63MKdJTxSXWPzQkjPhJ7zYOaTPKpAn2tG7Gfs5lJpBFrBvA3IbqkZk5Q8RFlhGZkDXVFjbvEOheRmnsUF/yAg=="/>
+                <enclosure url="https://raw.githubusercontent.com/xjbeta/AppUpdaterAppcasts/master/IINA-Plus/IINA+1798614251-1790259382.delta" sparkle:deltaFrom="1790259382" length="3855222" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="03AdtxzO0nMMbDtY4gFKBnzBxWusQdrrvTKD+d9+TWXeXAo/FT1zPuVrKPBQcSmfpOesWw2FFJQ44pgF9gNDCg=="/>
+                <enclosure url="https://raw.githubusercontent.com/xjbeta/AppUpdaterAppcasts/master/IINA-Plus/IINA+1798614251-1790028399.delta" sparkle:deltaFrom="1790028399" length="3887390" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="aKDtxB+5O8qR0noscngDuYL0JA4tQsB0OvtILut1jXbWAMVL/kaXbimTtA4BXgRUtQ2AYm/1cyEJeII+05N9Cw=="/>
+                <enclosure url="https://raw.githubusercontent.com/xjbeta/AppUpdaterAppcasts/master/IINA-Plus/IINA+1798614251-1789843833.delta" sparkle:deltaFrom="1789843833" length="3940774" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JJg/1yJIDsP9yEdPcAkPTUlD4ZrSaZFkNk8uahw5Qqoc5t2bhut+bIBY1mNUJWmw/EgMu9liyLzF9eCZZ6A/Dw=="/>
+                <enclosure url="https://raw.githubusercontent.com/xjbeta/AppUpdaterAppcasts/master/IINA-Plus/IINA+1798614251-1785934333.delta" sparkle:deltaFrom="1785934333" length="4187546" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="iZ7QBBi1g8guYLQHquTB1KyX2pkyjXkj30vElHc3dx1nMAhnZyon8XuG0WvntkMI5On01MH/hwN10gaAdCrrBA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.8.34</title>
             <pubDate>Fri, 25 Sep 2026 12:30:14 +0000</pubDate>
             <sparkle:version>1790339383</sparkle:version>
@@ -30,21 +45,6 @@
                 <enclosure url="https://raw.githubusercontent.com/xjbeta/AppUpdaterAppcasts/master/IINA-Plus/IINA+1790259382-1785934333.delta" sparkle:deltaFrom="1785934333" length="1842010" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="gZl+kGN8MzRx1yPRu0tTJ43R5iWpyRLqr0y39kwywbHP8YRmDmD2tvX94F8UW4iqi6yveTpMmCxpmen0uQ8mDA=="/>
                 <enclosure url="https://raw.githubusercontent.com/xjbeta/AppUpdaterAppcasts/master/IINA-Plus/IINA+1790259382-1785410675.delta" sparkle:deltaFrom="1785410675" length="2031838" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Sb3dflBB696EKyoTwm7qUz1xwJ0xmn5levYpqZIwU/jgTopLoRxCqgb0LBYtO/GuaeVeUXwN+qz6gHaPJrHcCw=="/>
                 <enclosure url="https://raw.githubusercontent.com/xjbeta/AppUpdaterAppcasts/master/IINA-Plus/IINA+1790259382-1783600342.delta" sparkle:deltaFrom="1783600342" length="6027618" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZC0mTGYWYvcFLKYtqptasSlzqV6NRosu22lKFQMZMuKoObMK1Pg1H5s+XZj9JUXdvqFXr0MqaT4ZV7+GfSOVDw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.8.32</title>
-            <pubDate>Mon, 21 Sep 2026 22:06:56 +0000</pubDate>
-            <sparkle:version>1790028399</sparkle:version>
-            <sparkle:shortVersionString>0.8.32</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.5</sparkle:minimumSystemVersion>
-            <enclosure url="https://raw.githubusercontent.com/xjbeta/AppUpdaterAppcasts/master/IINA-Plus/IINA+%200.8.32.zip" length="14433750" type="application/octet-stream" sparkle:edSignature="uDkLb4x2nZvuTCYDIM4KcIgTQTlAn/QD2AZkahQ50zAXsW2yM/BpbLyitNPixwAR16aN4iRbot/t9L5d18gPCw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://raw.githubusercontent.com/xjbeta/AppUpdaterAppcasts/master/IINA-Plus/IINA+1790028399-1789843833.delta" sparkle:deltaFrom="1789843833" length="1243154" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6IO3OP/rkr7h6dGmgbMmVEQ6LSh6S0K8D8QYjvP0YjDohTAQyWcX0Lptvg92kdArICdLrSipTDl9LMZXAOb+Bg=="/>
-                <enclosure url="https://raw.githubusercontent.com/xjbeta/AppUpdaterAppcasts/master/IINA-Plus/IINA+1790028399-1785934333.delta" sparkle:deltaFrom="1785934333" length="1734762" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0v//UQAIdJHLvYqJ3qJF9dKOmV7/nSpI54pXwSj1/npaAdTop/lVSQeUVgj+jllcnjlZcUjKd12epgvIdiAJCA=="/>
-                <enclosure url="https://raw.githubusercontent.com/xjbeta/AppUpdaterAppcasts/master/IINA-Plus/IINA+1790028399-1785410675.delta" sparkle:deltaFrom="1785410675" length="1972590" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rltGGSDKxbktANpwu0pCw1+yLvk7nCiLWH1H/v1KFT2CueBkMy5bfakVMJx/BoeEb+TzbNE4KM+AAKP9dU9SDw=="/>
-                <enclosure url="https://raw.githubusercontent.com/xjbeta/AppUpdaterAppcasts/master/IINA-Plus/IINA+1790028399-1783600342.delta" sparkle:deltaFrom="1783600342" length="6004846" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qjq6G59INk2xjOiohM8UKoqR8PABvFDCGjqwdn98MpOIzkrjPC3Fw+Jbyje+39AEVGFNUnI/MROE/QVPHJUCBA=="/>
-                <enclosure url="https://raw.githubusercontent.com/xjbeta/AppUpdaterAppcasts/master/IINA-Plus/IINA+1790028399-1783427311.delta" sparkle:deltaFrom="1783427311" length="5949022" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="2lWgM+C2esJ9A0cleK9zV/IXKBWo8KRRGq6zsnZk7CEPMagMcRQEpD5AcdrVS+zZwXeuCOelmdoyggfg5+voCQ=="/>
             </sparkle:deltas>
         </item>
         <item>
